@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sunset Atlas — Los mejores atardeceres del mundo</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://images.unsplash.com" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1 class="title">Sunset Atlas</h1>
+      <p class="subtitle">Una guía visual de los atardeceres más espectaculares del planeta</p>
+      <div class="search-bar">
+        <input type="text" id="search" placeholder="Buscar lugar, país o región..." aria-label="Buscar" />
+      </div>
+      <nav class="filters" id="filters" aria-label="Filtros por continente"></nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="stats" id="stats" aria-live="polite"></section>
+
+    <section class="gallery" id="gallery" aria-label="Galería de atardeceres"></section>
+
+    <p class="empty" id="empty" hidden>No se encontraron atardeceres con ese criterio.</p>
+  </main>
+
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <article class="modal-card">
+      <button class="modal-close" data-close aria-label="Cerrar">&times;</button>
+      <div class="modal-image" id="modal-image"></div>
+      <div class="modal-body">
+        <h2 id="modal-title"></h2>
+        <p class="modal-location" id="modal-location"></p>
+        <p class="modal-desc" id="modal-desc"></p>
+        <dl class="modal-meta">
+          <div><dt>Mejor época</dt><dd id="modal-season"></dd></div>
+          <div><dt>Hora ideal</dt><dd id="modal-time"></dd></div>
+          <div><dt>Mirador recomendado</dt><dd id="modal-spot"></dd></div>
+          <div><dt>Puntuación</dt><dd id="modal-rating"></dd></div>
+        </dl>
+      </div>
+    </article>
+  </div>
+
+  <footer class="footer">
+    <p>Sunset Atlas — persigue al sol allá donde se ponga.</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
